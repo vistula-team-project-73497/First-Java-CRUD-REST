@@ -5,6 +5,7 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import java.net.URI;
 import java.util.List;
+import java.util.Map;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -37,6 +38,14 @@ public class CustomerController {
         String search = name.strip();
         return customerRepository
                 .findByFirstNameContainingIgnoreCaseOrLastNameContainingIgnoreCase(search, search);
+    }
+
+    @GetMapping("/statistics")
+    public Map<String, Object> getStatistics() {
+        return Map.of(
+                "totalCustomers", customerRepository.count(),
+                "contributorStudentId", "71485"
+        );
     }
 
     @GetMapping("/{id}")
