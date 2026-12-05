@@ -27,6 +27,7 @@ The API is available at `http://localhost:8080`.
 | POST | `/api/customers` | `201` with the new customer and a `Location` header |
 | PUT | `/api/customers/{id}` | `200` with the updated customer |
 | DELETE | `/api/customers/{id}` | `204` with no response body |
+| GET | `/api/customers/statistics` | `200` with the current customer count and contributor student ID |
 
 Invalid customer data returns `400 Bad Request`. A missing customer ID
 returns `404 Not Found` when looking up, updating, or deleting a customer.
@@ -42,7 +43,7 @@ Invoke-WebRequest -UseBasicParsing -Uri 'http://localhost:8080/api/customers' -M
 ```
 
 ## API screenshots
-| GET | `/api/customers/statistics` | `200` with the current customer count and contributor student ID |
+
 
 ## Merged pull requests
 
