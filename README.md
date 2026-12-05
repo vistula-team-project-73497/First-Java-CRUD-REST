@@ -42,5 +42,11 @@ Invoke-WebRequest -UseBasicParsing -Uri 'http://localhost:8080/api/customers' -M
 ```
 
 ## API screenshots
+| GET | `/api/customers/statistics` | `200` with the current customer count and contributor student ID |
+
+## Merged pull requests
+
+- [My contribution to my partner's repository](https://github.com/vistula-team-project-71485/First-Java-CRUD-REST/pull/1)
+- [My partner's contribution to my repository](https://github.com/vistula-team-project-73497/First-Java-CRUD-REST/pull/1)
 
 Screenshots of the local application and API tests are in the [doc](doc/) directory.
